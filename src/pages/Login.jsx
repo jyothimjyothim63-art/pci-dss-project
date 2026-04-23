@@ -1,0 +1,16 @@
+import React from "react";
+
+function Login() {
+  return (
+    <div style={{ textAlign: "center", marginTop: "100px" }}>
+      <h2>Login</h2>
+
+      <input type="text" placeholder="Username" /><br /><br />
+      <input type="password" placeholder="Password" /><br /><br />
+
+      <button>Login</button>
+    </div>
+  );
+}
+
+export default Login;

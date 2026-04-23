@@ -1,9 +1,10 @@
+import Login from "./pages/Login";
+
 function App() {
   return (
     <div>
       <h1>PCI DSS Project</h1>
-      <p>Welcome to Security Compliance System</p>
-      <p>Day 1 Completed</p>
+      <Login />
     </div>
   );
 }
