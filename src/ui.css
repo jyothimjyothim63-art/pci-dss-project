@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+}
+
+/* glass box */
+.glass {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* input */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* button */
+.btn {
+  padding: 10px;
+  width: 100%;
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* layout */
+.flex {
+  display: flex;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* card */
+.card {
+  padding: 15px;
+  margin: 10px;
+}

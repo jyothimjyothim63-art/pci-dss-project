@@ -1,11 +1,33 @@
-import axios from "axios";
+export const getUsers = () => JSON.parse(localStorage.getItem("users")) || [];
 
-const API = axios.create({
-  baseURL: "http://localhost:8080/api",
-});
+export const registerUser = (user) => {
+  const users = getUsers();
+  users.push(user);
+  localStorage.setItem("users", JSON.stringify(users));
+};
 
-export const loginUser = (data) => API.post("/login", data);
+export const loginUser = (email, password) => {
+  return getUsers().find(u => u.email === email && u.password === password);
+};
 
-export const registerUser = (data) => API.post("/register", data);
+export const getRecords = () => JSON.parse(localStorage.getItem("records")) || [];
 
-export default API;
+export const createRecord = (record) => {
+  const records = getRecords();
+  records.push({ ...record, id: Date.now() });
+  localStorage.setItem("records", JSON.stringify(records));
+};
+
+export const deleteRecord = (id) => {
+  localStorage.setItem("records", JSON.stringify(getRecords().filter(r => r.id !== id)));
+};
+
+export const getStats = () => {
+  const r = getRecords();
+  return {
+    total: r.length,
+    active: r.filter(x => x.status === "Active").length,
+    pending: r.filter(x => x.status === "Pending").length,
+    completed: r.filter(x => x.status === "Completed").length,
+  };
+};

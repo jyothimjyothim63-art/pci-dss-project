@@ -1,0 +1,126 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body Background */
+body {
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+}
+
+/* Container */
+.dashboard-container {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Title */
+.dashboard-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #222;
+}
+
+.dashboard-subtitle {
+  color: #666;
+  margin-top: 8px;
+}
+
+/* Cards Layout */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* Individual Card */
+.card {
+  background: white;
+  padding: 25px;
+  width: 180px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 26px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* Buttons */
+.button-container {
+  margin-top: 50px;
+}
+
+.btn {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Primary Button */
+.btn-primary {
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* Success Button */
+.btn-success {
+  background: linear-gradient(45deg, #28a745, #5dd39e);
+  color: white;
+}
+
+.btn-success:hover {
+  transform: scale(1.05);
+}
+
+/* AI Section */
+.ai-section {
+  margin-top: 60px;
+}
+
+.ai-section h2 {
+  margin-bottom: 10px;
+}
+
+.ai-section p {
+  color: #555;
+  max-width: 500px;
+  margin: auto;
+}
+
+.btn-ai {
+  margin-top: 15px;
+  background: linear-gradient(45deg, #6f42c1, #b794f4);
+  color: white;
+}
+
+.btn-ai:hover {
+  transform: scale(1.05);
+}
+
