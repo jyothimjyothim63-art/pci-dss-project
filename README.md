@@ -1,16 +1,78 @@
-# React + Vite
+# PCI DSS Security Compliance System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional frontend application developed for monitoring and managing PCI DSS security compliance records.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Login & Registration
+- Dashboard Overview
+- Create Security Records
+- View Records List
+- Edit & Update Records
+- Delete Records
+- Analytics Dashboard with Charts
+- AI Risk Detection Panel
+- Responsive Modern UI
+- Local Storage Data Management
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React JS
+- JavaScript
+- CSS
+- Tailwind Style UI
+- Chart.js
+- React Router DOM
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Modules
+
+### Authentication
+- Login
+- Register
+- Logout
+
+### Dashboard
+- Compliance Statistics
+- Recent Records
+- Security Overview
+
+### Records Management
+- Create Records
+- Edit Records
+- Update Records
+- Delete Records
+
+### Analytics
+- Bar Charts
+- Pie Charts
+- Line Charts
+
+### AI Panel
+- Risk Detection
+- Security Alerts
+- Compliance Suggestions
+
+---
+
+## 📊 Sample Records
+
+- PCI Audit
+- Firewall Check
+- Data Encryption
+- Access Control
+- Vulnerability Scan
+- Security Policy
+- Risk Assessment
+- Network Monitoring
+
+---
+
+## ▶️ Run Project
+
+```bash
+npm install
+npm run dev
